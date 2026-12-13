@@ -267,8 +267,10 @@ semPower.aPriori <- function(effect = NULL, effect.measure = NULL,
     simCritChi <- qchisq(alpha, df = simDf, ncp = 0, lower.tail = FALSE)
     
     simImpliedNCP <- getNCP(simFmin.g, simRequiredN.g)
-
-    simFit <- getIndices.F(simFmin, simDf, p, pp[['SigmaHat']], Sigma, pp[['muHat']], pp[['mu']], simRequiredN.g)
+    simFit <- getIndices.F(fmin = simFmin, df = simDf, p = pp[['p']], 
+                           SigmaHat = pp[['SigmaHat']], Sigma = Sigma, 
+                           muHat = pp[['muHat']], mu = pp[['mu']], 
+                           N = simRequiredN.g)
     names(simFit) <- paste0('sim', names(simFit))
 
     # also compute chi bias in model h0 and model diff, as we now have the (analytical) ncp
