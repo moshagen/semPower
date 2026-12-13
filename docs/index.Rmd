@@ -3994,7 +3994,7 @@ summary(powerLI)
 ```
 
 
-```{r figureModLI, echo=FALSE, out.width="90%", fig.align = "left", fig.cap = "A single factor measured at two occasions. The model includes  autocorrelated indicator residuals  (which are all zero in the population). In the H0 model, the loadings are restricted to be equal across groups (highlighted in red)."}
+```{r figureModLI, echo=FALSE, out.width="90%", fig.align = "left", fig.cap = "A single factor measured at two occasions. The model includes autocorrelated indicator residuals  (which are all zero in the population). In the H0 model, the loadings are restricted to be equal across measurement occasions (highlighted in red)."}
 knitr::include_graphics("fig/li.png")
 ```
 
